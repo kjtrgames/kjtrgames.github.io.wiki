@@ -1,2 +1,2 @@
 # KIJITORAGAMES wikiへようこそ！
-## 何も言うことはない。
+## [プログラミング](https://github.com/osakanakuwaenai/osakanakuwaenai.github.io/wiki/programing)
